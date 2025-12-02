@@ -1,0 +1,11 @@
+C:\Users\La guerfanita\source\repos\Conjuntos\bin\Debug\Conjuntos.exe.config
+C:\Users\La guerfanita\source\repos\Conjuntos\bin\Debug\Conjuntos.exe
+C:\Users\La guerfanita\source\repos\Conjuntos\bin\Debug\Conjuntos.pdb
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.csproj.AssemblyReference.cache
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.Form1.resources
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.Properties.Resources.resources
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.csproj.GenerateResource.cache
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.csproj.CoreCompileInputs.cache
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.exe
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.pdb
+C:\Users\La guerfanita\source\repos\Conjuntos\obj\Debug\Conjuntos.exe.config

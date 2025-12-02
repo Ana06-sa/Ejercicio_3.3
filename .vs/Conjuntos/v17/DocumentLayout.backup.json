@@ -1,0 +1,78 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|c:\\users\\la guerfanita\\source\\repos\\conjuntos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\accesos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E99369F-45D1-44D3-8E9D-FAD54D744B70}|Conjuntos.csproj|solutionrelative:accesos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Accesos.cs",
+              "DocumentMoniker": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Accesos.cs",
+              "RelativeDocumentMoniker": "Accesos.cs",
+              "ToolTip": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Accesos.cs",
+              "RelativeToolTip": "Accesos.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwC4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T03:03:21.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Form1.cs*",
+              "RelativeToolTip": "Form1.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAIAwwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:56:03.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\La guerfanita\\source\\repos\\Conjuntos\\Form1.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T02:45:47.423Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
